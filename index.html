@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Furni Papan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="login" class="kotak">
+    <h1>Furni Papan</h1>
+    <p>Sistem Penjualan dan Persediaan Perabot Papan</p>
+    <form id="formLogin">
+      <label>Hak akses</label>
+      <select id="role">
+        <option>Admin</option>
+        <option>Kasir</option>
+        <option>Gudang</option>
+      </select>
+      <label>Kata sandi</label>
+      <input type="password" id="sandi" required>
+      <button>Masuk</button>
+    </form>
+  </div>
+
+  <div id="beranda" class="kotak lebar" hidden>
+    <h2 id="sapaan"></h2>
+    <nav id="menu"></nav>
+    <h3 id="judul"></h3>
+    <div id="isi"></div>
+    <button id="keluar">Keluar</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

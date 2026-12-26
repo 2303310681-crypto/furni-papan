@@ -1,0 +1,27 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 16px;
+  min-height: 100vh;
+  box-sizing: border-box;
+  background-color: #f3eadc;
+  background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240' fill='none' stroke='%23b7833f' stroke-width='3' stroke-opacity='0.4' stroke-linecap='round' stroke-linejoin='round'><path d='M35 25v80M35 68h42v37M35 38h14v30'/><path d='M125 160h90M135 160v50M205 160v50M135 172h70'/><path d='M150 25h55v80h-55zM150 52h55M150 78h55'/><path d='M30 140h60v68H30zM60 140v68M52 170v10M68 170v10M36 208v8M84 208v8'/></svg>");
+}
+
+/* Kotak login dan beranda */
+.kotak { max-width: 340px; margin: 60px auto; padding: 24px; background: white; border-top: 8px solid #b7833f; border-radius: 8px; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12); }
+.lebar { max-width: 800px; }
+h1, h2 { color: #1f5c47; }
+
+/* Form dan tombol */
+select, input, button { width: 100%; box-sizing: border-box; padding: 9px; margin: 4px 0 12px; font-size: 15px; }
+button { background: #1f5c47; color: white; border: none; border-radius: 4px; cursor: pointer; }
+
+/* Menu */
+nav { display: flex; flex-wrap: wrap; gap: 6px; }
+nav button { width: auto; }
+
+/* Tabel */
+table { width: 100%; border-collapse: collapse; margin-bottom: 12px; }
+th, td { text-align: left; padding: 8px; border-bottom: 1px solid #cbd6d0; }
+td button { width: auto; margin: 0; }
